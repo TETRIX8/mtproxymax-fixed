@@ -1,4 +1,8 @@
-# MTProxyMax Fixed Version
+# MTProxyMax Fixed
+
+Здесь версия MTProxyMax с исправлениями перезагрузки конфигурации. Изменения по сравнению с исходной версией записаны ниже.
+
+`#mtproxy` `#конфигурация` `#shell`
 
 This is a customized and optimized version of MTProxyMax with several critical fixes for production use.
 
